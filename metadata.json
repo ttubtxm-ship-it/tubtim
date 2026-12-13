@@ -1,0 +1,6 @@
+{
+  "name": "MeowCare",
+  "description": "แอปดูแลสุขภาพแมวครบวงจร โปรไฟล์แมว บันทึกน้ำหนัก วัคซีน ถ่ายพยาธิ ปฏิทินแจ้งเตือน คู่มืออาหารตามวัย คลังรูปความทรงจำ และ AI วิเคราะห์อาการกับถามตอบสุขภาพแมวโดยไม่ต้องเข้าสู่ระบบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
